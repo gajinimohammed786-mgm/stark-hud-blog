@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building the Stark HUD Blog System // STARK HUD</title>
+  <meta name="description" content="How this Stark HUD blog was engineered with HTML and CSS.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="arc-reactor" aria-hidden="true"></span>
+        <span class="brand-name">STARK<span>//</span>HUD</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../index.html" class="active">Mission Logs</a>
+        <a href="../armory.html">Suit Armory</a>
+        <a href="../about.html">Dossier</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow-container">
+    <article>
+      <header class="article-header">
+        <div class="post-meta">
+          <time datetime="2026-12-26">2026.12.26</time>
+          <span class="tag">MARK LXXXV</span>
+        </div>
+        <h1>Building the Stark HUD Blog System</h1>
+      </header>
+
+      <div class="article-body">
+        <p>You don't need a room full of Stark Industries servers to run a fast, sharp-looking website. This entire HUD interface runs on plain HTML and CSS.</p>
+
+        <h2>Modular Architecture</h2>
+        <p>Every view—Mission Logs, the Suit Armory, and the Personnel Dossier—pulls from a single <code>styles.css</code> blueprint so the cyan grid, arc-reactor badge, and typography stay synchronized.</p>
+
+        <h2>How to Log a New Mission</h2>
+        <ol>
+          <li>Duplicate this file inside <code>posts/</code> and rename it (for example, <code>sokovia-report.html</code>).</li>
+          <li>Update the mission date, armor tag, title, and debrief text.</li>
+          <li>Add a new <code>&lt;article class="post-card"&gt;</code> block to <code>index.html</code> linking to your debrief.</li>
+        </ol>
+
+        <pre><code>&lt;a href="posts/sokovia-report.html"&gt;Sokovia Field Report&lt;/a&gt;</code></pre>
+
+        <a href="../index.html" class="back-link">&larr; RETURN TO MISSION LOGS</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>STARK INDUSTRIES &bull; AVENGERS INITIATIVE &bull; BUILT WITH HTML &amp; CSS</p>
+    </div>
+  </footer>
+</body>
+</html>
