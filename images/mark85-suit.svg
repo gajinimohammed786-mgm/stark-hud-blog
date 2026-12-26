@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" role="img" aria-label="3D Mark LXXXV Armor Chestplate">
+  <defs>
+    <linearGradient id="armorRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+    <linearGradient id="armorGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <radialGradient id="chestCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#00d8ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="chestGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Holographic Base Ring -->
+  <ellipse cx="150" cy="232" rx="115" ry="16" fill="none" stroke="#00d8ff" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 5"/>
+
+  <!-- Shoulders & Collar (Gold + Red) -->
+  <path d="M36 74 L92 42 L124 62 L176 62 L208 42 L264 74 L244 134 L216 142 L204 214 L150 228 L96 214 L84 142 L56 134 Z"
+        fill="url(#armorRed)" stroke="#fca5a5" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Gold Shoulder Pauldrons -->
+  <path d="M36 74 L92 42 L110 74 L68 118 Z" fill="url(#armorGold)" stroke="#fef3c7" stroke-opacity="0.5"/>
+  <path d="M264 74 L208 42 L190 74 L232 118 Z" fill="url(#armorGold)" stroke="#fef3c7" stroke-opacity="0.5"/>
+
+  <!-- Gold Rib / Abs Plating -->
+  <path d="M114 148 L186 148 L180 208 L150 220 L120 208 Z" fill="url(#armorGold)" fill-opacity="0.9"/>
+  <line x1="116" y1="172" x2="184" y2="172" stroke="#78350f" stroke-width="2"/>
+  <line x1="118" y1="194" x2="182" y2="194" stroke="#78350f" stroke-width="2"/>
+
+  <!-- Mark 85 Hexagonal Chest Reactor -->
+  <polygon points="150,78 182,96 174,132 126,132 118,96" fill="#09111e" stroke="url(#armorGold)" stroke-width="3"/>
+  <polygon points="150,86 174,100 168,126 132,126 126,100" fill="url(#chestCore)" filter="url(#chestGlow)"/>
+</svg>
