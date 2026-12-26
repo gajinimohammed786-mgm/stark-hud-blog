@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="3D Iron Man Helmet">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#00d8ff" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#dc2626" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070b12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crimson3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="45%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#5c0b0b"/>
+    </linearGradient>
+    <linearGradient id="crimsonSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="50%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+    <linearGradient id="gold3d" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="35%" stop-color="#f59e0b"/>
+      <stop offset="75%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="eyeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#00d8ff"/>
+    </linearGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Holographic Backdrop -->
+  <circle cx="160" cy="170" r="145" fill="url(#bgGlow)"/>
+  <circle cx="160" cy="170" r="132" fill="none" stroke="#00d8ff" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <circle cx="160" cy="170" r="118" fill="none" stroke="#f59e0b" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Outer Helmet Shell (3D Crimson) -->
+  <path d="M160 32 C102 32 68 78 66 142 L62 204 L76 248 L108 286 L160 302 L212 286 L244 248 L258 204 L254 142 C252 78 218 32 160 32 Z"
+        fill="url(#crimson3d)" stroke="#fca5a5" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Ear/Jaw Side Plates -->
+  <path d="M64 150 L50 170 L54 222 L76 246 L76 168 Z" fill="url(#crimsonSide)" stroke="#7f1d1d" stroke-width="1"/>
+  <path d="M256 150 L270 170 L266 222 L244 246 L244 168 Z" fill="url(#crimsonSide)" stroke="#7f1d1d" stroke-width="1"/>
+
+  <!-- Center Forehead Ridge -->
+  <path d="M144 34 L160 28 L176 34 L170 96 L160 104 L150 96 Z" fill="url(#crimson3d)" stroke="#fca5a5" stroke-opacity="0.3"/>
+
+  <!-- Gold Faceplate (3D Beveled) -->
+  <path d="M104 92 L134 86 L146 106 L174 106 L186 86 L216 92 L236 138 L228 196 L208 232 L198 268 L160 284 L122 268 L112 232 L92 196 L84 138 Z"
+        fill="url(#gold3d)" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Cheek & Nose 3D Shading Facets -->
+  <path d="M146 106 L160 116 L174 106 L168 188 L160 198 L152 188 Z" fill="#d97706" fill-opacity="0.45"/>
+  <path d="M92 196 L124 206 L122 268 L112 232 Z" fill="#78350f" fill-opacity="0.45"/>
+  <path d="M228 196 L196 206 L198 268 L208 232 Z" fill="#78350f" fill-opacity="0.45"/>
+
+  <!-- Chin Plate -->
+  <path d="M126 244 L160 252 L194 244 L188 272 L160 284 L132 272 Z" fill="url(#crimson3d)" stroke="#fca5a5" stroke-opacity="0.35"/>
+
+  <!-- Mouth Slit -->
+  <path d="M132 232 L188 232 L184 240 L136 240 Z" fill="#291206"/>
+
+  <!-- Glowing Cyan Eyes -->
+  <path d="M102 152 L144 162 L138 176 L104 168 Z" fill="url(#eyeGlow)" filter="url(#neon)"/>
+  <path d="M218 152 L176 162 L182 176 L216 168 Z" fill="url(#eyeGlow)" filter="url(#neon)"/>
+
+  <!-- HUD Targeting Brackets -->
+  <path d="M36 68 L36 44 L60 44" fill="none" stroke="#00d8ff" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M284 68 L284 44 L260 44" fill="none" stroke="#00d8ff" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M36 272 L36 296 L60 296" fill="none" stroke="#00d8ff" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M284 272 L284 296 L260 296" fill="none" stroke="#00d8ff" stroke-width="2" stroke-opacity="0.8"/>
+</svg>
