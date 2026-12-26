@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-label="3D Arc Reactor Core">
+  <defs>
+    <radialGradient id="corePlasma" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#a5f3fc"/>
+      <stop offset="68%" stop-color="#00d8ff"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titaniumRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="arcGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Ambient Aura -->
+  <circle cx="140" cy="140" r="130" fill="url(#corePlasma)" opacity="0.35"/>
+
+  <!-- Outer Titanium Housing -->
+  <circle cx="140" cy="140" r="108" fill="#0b1220" stroke="url(#titaniumRing)" stroke-width="10"/>
+  <circle cx="140" cy="140" r="94" fill="none" stroke="#00d8ff" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- 10 Electromagnetic Coils -->
+  <g stroke="#00d8ff" stroke-width="6" stroke-linecap="round" filter="url(#arcGlow)">
+    <line x1="140" y1="42" x2="140" y2="64"/>
+    <line x1="197" y1="61" x2="184" y2="79"/>
+    <line x1="233" y1="110" x2="212" y2="117"/>
+    <line x1="233" y1="170" x2="212" y2="163"/>
+    <line x1="197" y1="219" x2="184" y2="201"/>
+    <line x1="140" y1="238" x2="140" y2="216"/>
+    <line x1="83" y1="219" x2="96" y2="201"/>
+    <line x1="47" y1="170" x2="68" y2="163"/>
+    <line x1="47" y1="110" x2="68" y2="117"/>
+    <line x1="83" y1="61" x2="96" y2="79"/>
+  </g>
+
+  <!-- Inner Energy Ring -->
+  <circle cx="140" cy="140" r="64" fill="none" stroke="#67e8f9" stroke-width="8" filter="url(#arcGlow)"/>
+  <circle cx="140" cy="140" r="52" fill="#071324" stroke="url(#titaniumRing)" stroke-width="4"/>
+
+  <!-- Central Triangle/Core -->
+  <polygon points="140,98 176,162 104,162" fill="none" stroke="#ffffff" stroke-width="4" filter="url(#arcGlow)"/>
+  <circle cx="140" cy="140" r="24" fill="url(#corePlasma)" filter="url(#arcGlow)"/>
+</svg>
