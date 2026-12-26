@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STARK HUD // Mission Logs</title>
+  <meta name="description" content="Stark Industries engineering logs, Avengers mission debriefs, and armor telemetry.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="arc-reactor" aria-hidden="true"></span>
+        <span class="brand-name">STARK<span>//</span>HUD</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Mission Logs</a>
+        <a href="armory.html">Suit Armory</a>
+        <a href="about.html">Dossier</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hud-banner">
+      <div>
+        <span class="status-pill">J.A.R.V.I.S. // SYSTEM ONLINE</span>
+        <h1>Stark Lab &amp; Avengers Field Logs</h1>
+        <p>Engineering notes, 3D suit diagnostics, and mission debriefs straight from the workshop.</p>
+      </div>
+      <div class="holo-3d-stage">
+        <img src="images/ironman-helmet.svg" alt="3D Holographic Iron Man Helmet" class="holo-3d-item">
+      </div>
+    </section>
+
+    <div class="hud-connector-bar" aria-hidden="true">
+      <span class="connector-node red"></span>
+      <span class="connector-node"></span>
+      <span class="connector-node gold"></span>
+    </div>
+
+    <div class="hud-grid">
+      <section aria-label="Mission logs">
+        <p class="section-label">// Latest Transmissions</p>
+        <div class="post-list">
+          <article class="post-card">
+            <div class="post-meta">
+              <time datetime="2026-12-26">2026.12.26</time>
+              <span class="tag">MARK LXXXV</span>
+            </div>
+            <h2><a href="posts/first-post.html">Building the Stark HUD Blog System</a></h2>
+            <p>How this holographic dashboard was engineered with pure HTML &amp; CSS, plus how to deploy new mission logs.</p>
+            <a href="posts/first-post.html" class="read-more">OPEN DEBRIEF &rarr;</a>
+          </article>
+
+          <article class="post-card">
+            <div class="post-meta">
+              <time datetime="2026-12-20">2026.12.20</time>
+              <span class="tag">J.A.R.V.I.S.</span>
+            </div>
+            <h2><a href="posts/second-post.html">5 Engineering Rules From the Malibu Workshop</a></h2>
+            <p>High-contrast HUD typography, modular grid layouts, and zero-bloat performance for every mission.</p>
+            <a href="posts/second-post.html" class="read-more">OPEN DEBRIEF &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <aside class="hud-sidebar hud-link-bridge" aria-label="System telemetry">
+        <div class="hud-widget">
+          <h3>Power Core // 3D Scan</h3>
+          <div class="telemetry-core-wrap holo-3d-stage">
+            <img src="images/arc-reactor.svg" alt="3D Arc Reactor Core" class="holo-3d-item">
+          </div>
+          <ul class="telemetry-list">
+            <li><span>Arc Reactor</span><span>100%</span></li>
+            <li><span>Active Armor</span><span>MK-85</span></li>
+            <li><span>AI Assistant</span><span>J.A.R.V.I.S.</span></li>
+            <li><span>Base</span><span>Avengers HQ</span></li>
+          </ul>
+        </div>
+
+        <div class="hud-widget">
+          <h3>Quick Access</h3>
+          <p style="margin: 0 0 0.75rem; color: var(--muted); font-size: 0.92rem;">
+            Browse 3D armor holograms and system specs in the Armory.
+          </p>
+          <a href="armory.html" class="read-more">INSPECT ARMORY &rarr;</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>STARK INDUSTRIES &bull; AVENGERS INITIATIVE &bull; BUILT WITH HTML &amp; CSS</p>
+    </div>
+  </footer>
+</body>
+</html>
